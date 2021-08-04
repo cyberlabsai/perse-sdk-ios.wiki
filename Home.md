@@ -1,6 +1,6 @@
-# Perse SDK Lite iOS
+# Perse SDK iOS
 
-The Perse CocoaPods SDK Lite:
+The Perse CocoaPods SDK:
 * Top notch facial detection model;
 * Anti-spoofing;
 * Feedback on image quality;
@@ -9,6 +9,9 @@ The Perse CocoaPods SDK Lite:
 * [Camera](https://github.com/Yoonit-Labs/ios-yoonit-camera/) integration and abstraction;
 
 This SDK provides abstracts the communication with the Perse's API endpoints and also convert the response from json to a pre-defined [responses](https://github.com/cyberlabsai/perse-sdk-ios/wiki/4.-API#responses).
+
+> #### Just need the API and not the camera integration?
+> See the [Perse SDK Lite iOS](https://github.com/cyberlabsai/perse-sdk-lite-ios) version.
 
 > #### Want to test the endpoints?
 > You can test our endpoints using this [Swagger UI Playground](https://api.getperse.com/swagger/).
